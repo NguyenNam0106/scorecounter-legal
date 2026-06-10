@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: default
 title: Score Counter — Legal
 ---
 

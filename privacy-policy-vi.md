@@ -1,7 +1,6 @@
 ---
-layout: page
+layout: default
 title: Chính sách bảo mật
-permalink: /privacy-vi/
 ---
 
 # Chính sách bảo mật — Score Counter

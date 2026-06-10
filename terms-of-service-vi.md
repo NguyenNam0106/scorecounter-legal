@@ -1,7 +1,6 @@
 ---
-layout: page
+layout: default
 title: Điều khoản sử dụng
-permalink: /terms-vi/
 ---
 
 # Điều khoản sử dụng — Score Counter

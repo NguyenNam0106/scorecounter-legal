@@ -1,7 +1,6 @@
 ---
-layout: page
+layout: default
 title: Terms of Service
-permalink: /terms/
 ---
 
 # Terms of Service — Score Counter

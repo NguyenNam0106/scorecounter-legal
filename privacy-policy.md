@@ -1,7 +1,6 @@
 ---
-layout: page
+layout: default
 title: Privacy Policy
-permalink: /privacy/
 ---
 
 # Privacy Policy — Score Counter

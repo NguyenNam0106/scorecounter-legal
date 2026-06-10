@@ -3,7 +3,3 @@ description: Privacy Policy and Terms of Service for Score Counter iOS app.
 theme: jekyll-theme-cayman
 markdown: kramdown
 encoding: utf-8
-
-# Disable Jekyll's default exclude list — we want all files served
-include:
-  - "*.md"
